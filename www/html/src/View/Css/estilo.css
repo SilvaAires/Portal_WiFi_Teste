@@ -1,0 +1,267 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to right, #0f172a, #1e293b); /* azul escuro para azul mais claro */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f1f5f9; /* cinza claro */
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    background-color: rgba(15, 23, 42, 0.85); /* azul escuro translúcido */
+    border-radius: 16px;
+    padding: 30px 40px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    max-width: 500px;
+    width: 100%;
+}
+
+/* Título */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ffffff; /* azul claro */
+}
+
+/* Rótulos e inputs */
+label {
+    color: #cbd5e1;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+input[type="text"],
+input[type="password"] {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: #f1f5f9;
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+    margin-bottom: 15px;
+    transition: border 0.3s;
+    text-align: center;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #60a5fa; /* azul claro */
+    box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.4);
+    text-align: center;
+}
+
+/* Botão */
+button[type="submit"] {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #2563eb;
+}
+
+/* Link de cadastro */
+a {
+    color: #93c5fd;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+/* Toast Notifications */
+/* Estilo básico do toast */
+.toast {
+  min-width: 360px;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f8fafc;
+  border-left: 6px solid transparent;
+  overflow: hidden;
+  animation: slideIn 0.4s ease-out;
+}
+
+.toast-header {
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 1rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.toast-body {
+  padding: 18px;
+  font-size: 0.95rem;
+  color: #1e293b;
+  background-color: #f1f5f9;
+}
+
+/* Tipos de toast */
+.toast.sucesso {
+  border-left-color: #22c55e;
+}
+
+.toast.erro {
+  border-left-color: #ef4444;
+}
+
+.toast.info {
+  border-left-color: #3b82f6;
+}
+
+/* Animação */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Estilo para centralizar os requisitos de senha */
+/* Container dos requisitos */
+#requisitosSenha {
+    text-align: center;
+    margin: 20px auto 0;
+    max-width: 280px;
+}
+
+/* Cada linha de requisito */
+.requisito-linha {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 8px 0;
+    gap: 8px;
+}
+
+/* Ícones com largura fixa para perfeito alinhamento */
+.icone-validacao {
+    font-size: 18px;
+    width: 24px;
+    text-align: center;
+    display: inline-block;
+}
+
+/* Texto dos requisitos */
+.texto-requisito {
+    white-space: nowrap;
+}
+/*#requisitosSenha {
+    text-align: center;
+}
+
+#requisitosSenha p {
+    margin: 2px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px; /* espaçamento entre ícone e texto */
+/*}
+.material-icons {
+    font-size: 1rem;
+    vertical-align: middle;
+/*}
+.text-success {
+    color: #22c55e !important;
+}*/
+/*.text-danger {
+    color: #ef4444 !important;
+}*/
+
+
+
+/*.toast {
+  min-width: 360px;
+  max-width: 420px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  border-left: 5px solid #d32f2f;
+}
+
+.toast-header {
+  background-color: #d32f2f;
+  color: white;
+  padding: 10px 16px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.toast-header strong {
+  font-size: 1.1rem;
+}
+
+.toast-header small {
+  font-size: 0.9rem;
+  color: #f5f5f5;
+  margin-left: auto;
+  margin-right: 10px;
+}
+
+.toast-header .close {
+  color: #fff;
+  font-size: 1.4rem;
+  opacity: 0.8;
+  transition: color 0.2s;
+}
+
+.toast-header .close:hover {
+  color: #ccc;
+}
+
+.toast-body {
+  color: #333;
+  padding: 16px;
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: #f9f9f9;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}*/
+
+
+/* Mensagem de erro */
+#mensagemErro {
+    font-weight: bold;
+}
+
+/* Responsividade */
+@media (max-width: 576px) {
+    .container {
+        padding: 25px 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,213 @@
+body {
+    background: linear-gradient(to right, #0f172a, #1e293b);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #f1f5f9;
+    padding: 30px 20px;
+}
+
+.tutorial-container {
+    position: relative;
+    background-color: rgba(15, 23, 42, 0.9);
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Botão de fechar */
+.close-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: #f1f5f9;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    z-index: 10;
+}
+
+.close-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.card-tutorial {
+    background-color: #1e293b;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-img-container {
+    height: 420px;
+    /* Aumentei ainda mais a altura */
+    padding: 15px;
+    background-color: #0f172a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-img-top {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.card-body {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.card-title {
+    color: #60a5fa;
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.card-text {
+    color: #cbd5e1;
+    font-size: 0.9rem;
+    /* Texto menor */
+    line-height: 1.5;
+}
+
+.card-text p,
+.card-text ul {
+    margin-bottom: 8px;
+    /* Espaçamento reduzido */
+}
+
+.card-text ul {
+    padding-left: 20px;
+}
+
+.step-badge {
+    background-color: #3b82f6;
+    color: white;
+    font-size: 0.9rem;
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    z-index: 1;
+}
+
+.page-header {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.page-header .lead {
+    font-size: 1.1rem;
+    color: #94a3b8;
+}
+
+.info-footer {
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Ajustes para telas menores */
+@media (max-width: 1200px) {
+    .card-img-container {
+        height: 380px;
+    }
+}
+
+@media (max-width: 992px) {
+    .card-img-container {
+        height: 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .card-img-container {
+        height: 280px;
+    }
+
+    .card-body {
+        padding: 15px;
+    }
+}
+
+.custom-navbar {
+    background-color: rgba(15, 23, 42, 0.95);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    padding: 12px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.nav-logo {
+    height: 40px;
+    width: auto;
+}
+
+.nav-left,
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-link {
+    color: #93c5fd;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.nav-link:hover {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+.social-icon {
+    font-size: 1.2rem;
+    transition: transform 0.3s;
+}
+
+.social-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Ajuste para o conteúdo principal não ficar atrás da navbar */
+body {
+    padding-top: 70px;
+}

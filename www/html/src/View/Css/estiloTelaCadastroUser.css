@@ -1,0 +1,164 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.sidebar {
+    width: 220px;
+    background: #343a40;
+    color: white;
+    min-height: 100vh;
+    padding: 1.5rem 1rem;
+}
+
+.sidebar h5 {
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sidebar .nav-link {
+    color: white;
+    font-weight: 500;
+    padding: 0.6rem 1rem;
+    border-radius: 5px;
+}
+
+.sidebar .nav-link:hover {
+    background: #495057;
+}
+
+.main-content {
+    flex: 1;
+    padding: 2rem;
+}
+
+.form-section {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.table-section {
+    background: white;
+    padding: 1.5rem;
+    /*margin-top: 2rem;*/
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.table thead {
+    background-color: #343a40;
+    color: white;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+}
+
+.btn-warning {
+    color: #000;
+    font-weight: 600;
+}
+
+.btn-danger {
+    font-weight: 600;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.search-inputs input {
+    margin-bottom: 1rem;
+}
+
+.btn-block {
+    width: 100%;
+}
+
+.table-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+/* Adicione ao seu arquivo CSS */
+.card.filter-card {
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.card.filter-card .card-header {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+.card.filter-card .form-group {
+    margin-bottom: 0.5rem;
+}
+
+.form-group {
+    margin-bottom: 0.5rem; /* Ajuste conforme necessário */
+}
+
+.align-button-with-input {
+    padding-top: 1.7rem; /* Compensa a altura do label */
+}
+
+.toast {
+    min-width: 360px;
+    max-width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f8fafc;
+    border-left: 6px solid transparent;
+    overflow: hidden;
+    animation: slideIn 0.4s ease-out;
+}
+
+.toast-header {
+    padding: 12px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    font-size: 1rem;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.toast-body {
+    padding: 18px;
+    font-size: 0.95rem;
+    color: #1e293b;
+    background-color: #f1f5f9;
+}
+
+/* Tipos de toast */
+.toast.sucesso {
+    border-left-color: #22c55e;
+}
+
+.toast.erro {
+    border-left-color: #ef4444;
+}
+
+.toast.info {
+    border-left-color: #3b82f6;
+}
+
+/* Animação */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
